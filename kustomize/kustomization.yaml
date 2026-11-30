@@ -11,4 +11,4 @@ resources:
 images:
   - name: odprti-racuni
     newName: rg.fr-par.scw.cloud/djnd/odprti-racuni
-    newTag: 'ea1cc16d10093af4c27b2c9e7a22ecbce0b1e481'
+    newTag: '72b856b2156eaebb58b983eb719321aee1d9c80c'
