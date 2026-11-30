@@ -86,7 +86,7 @@
             <div>
                 <div class="minicard-donations-title-long">
                     <h4>Kako smo porabili zbrane donacije</h4>
-                    <div>{{ donation.purpose_of_donations|safe_markdown }}</div>
+                    <div>{{ donation.purpose_of_donations|default_if_none:""|safe_markdown }}</div>
                 </div>
             </div>
         </div>
