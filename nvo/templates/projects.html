@@ -16,7 +16,7 @@
                 <div class="main">
                     <div class="project-desc-header" onclick="showHide('{{ forloop.counter }}')">
                         <div class="show-hide-wrapper">
-                            <img src="{% static '/images/icons/projekti-puscica.svg' %}" class="show-hide-button" alt="Puščica, ki kaže desno. Ob razširitvi kartice se zavrti za 90 stopinj in kaže navzdol." />
+                            <img src="{% static 'images/icons/projekti-puscica.svg' %}" class="show-hide-button" alt="Puščica, ki kaže desno. Ob razširitvi kartice se zavrti za 90 stopinj in kaže navzdol." />
                         </div>
                         <h4>{{ project.name }}</h4>
                     </div>
@@ -42,7 +42,7 @@
                     <div class="project-desc-header" onclick="showHide('{{ forloop.counter }}')">
                         <p>{{ project.organization_share|floatformat:2 }} EUR / {{ project.value|floatformat:2 }} EUR</p>
                     </div>
-                    
+
                     <div class="more">
                         <i>Trajanje projekta</i>
                         <p>
@@ -135,7 +135,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/vec-info.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/vec-info.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -159,7 +159,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/deli.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/deli.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -195,7 +195,7 @@ $(document).ready(function() {
           year_and_subpage: {{ year }} + "-projekti"
         }
     });
-    
+
 });
 </script>
 {% endblock %}

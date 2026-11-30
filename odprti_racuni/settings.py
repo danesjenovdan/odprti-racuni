@@ -32,9 +32,9 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql_psycopg2",
         "HOST": os.getenv("DJANGO_DATABASE_HOST", "localhost"),
         "PORT": os.getenv("DJANGO_DATABASE_PORT", "5432"),
-        "NAME": os.getenv("DJANGO_DATABASE_NAME", "odprti-racuni"),
-        "USER": os.getenv("DJANGO_DATABASE_USERNAME", "postgres"),
-        "PASSWORD": os.getenv("DJANGO_DATABASE_PASSWORD", "postgres"),
+        "NAME": os.getenv("DJANGO_DATABASE_NAME", "odprti_racuni"),
+        "USER": os.getenv("DJANGO_DATABASE_USERNAME", "odprti_racuni"),
+        "PASSWORD": os.getenv("DJANGO_DATABASE_PASSWORD", "changeme"),
     }
 }
 
