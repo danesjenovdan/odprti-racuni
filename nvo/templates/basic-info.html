@@ -8,7 +8,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/info-1.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/info-1.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -30,11 +30,11 @@
                 <p>
                     <i>TRR:</i> {{ organization.trr }}
                 </p>
-                
+
                 {% if organization.is_charity or organization.is_for_the_public_good %}
                 <div class="horizontal-divider"></div>
                 {% endif %}
-                
+
                 {% if organization.is_charity %}
                     <p class="note">
                         <i>Organizacija ima status</i> humanitarne organizacije {% if organization.is_for_the_public_good %}
@@ -52,7 +52,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/info-report.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/info-report.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -71,7 +71,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/info-ljudje.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/info-ljudje.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -119,7 +119,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/info-place.svg' %}" alt=""/>
+                    <img src="{% static 'images/icons/info-place.svg' %}" alt=""/>
                 </div>
             </div>
             <div>
@@ -146,7 +146,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/vec-info.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/vec-info.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -208,7 +208,7 @@
         <div class="minicard">
             <div>
                 <div class="icon">
-                    <img src="{% static '/images/icons/deli.svg' %}" alt="" />
+                    <img src="{% static 'images/icons/deli.svg' %}" alt="" />
                 </div>
             </div>
             <div>
@@ -240,7 +240,7 @@ $(document).ready(function() {
           year_and_subpage: {{ year }} + "-izkaznica"
         }
     });
-    
+
 });
 </script>
 {% endblock %}
