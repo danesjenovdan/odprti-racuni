@@ -15,11 +15,11 @@ services:
       - ./:/app
 
   db:
-    image: postgres:16
+    image: postgres:16-alpine
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: odprti-racuni
+      POSTGRES_DB: odprti_racuni
+      POSTGRES_USER: odprti_racuni
+      POSTGRES_PASSWORD: changeme
     ports:
       - 5432:5432
     volumes:
